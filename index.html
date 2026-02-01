@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+<<<<<<< HEAD
 <html data-wf-domain="tizibulacios.webflow.io" data-wf-page="67a964e8bf492119e7f00ce4" data-wf-site="67a964e8bf492119e7f00cdd" data-wf-status="1">
 <head>
     <meta charset="utf-8"/>
@@ -173,3 +174,156 @@
     <script src="https://cdn.prod.website-files.com/67a964e8bf492119e7f00cdd/js/webflow.f2a8f7c1.587993bfd9bcd62f.js" type="text/javascript" integrity="sha384-OvC+/XATDy2OebZHsJNyXVSIpyGOKjNNGNkai5s6ZHoqwG9XcTYHPe/587DGsrzD" crossorigin="anonymous"></script>
 </body>
 </html>
+=======
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lucio Albani | Portfolio Front-End</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background-color: #0a0a0a;
+            color: #ffffff;
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .electric-blue { color: #007bff; }
+        .bg-electric { background-color: #007bff; }
+        .border-dark { border-color: #222222; }
+        .silver-mist { color: #888888; }
+       
+        /* Navbar Fija */
+        .sticky-nav {
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            background-color: rgba(10, 10, 10, 0.8);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid #222222;
+        }
+
+
+        .text-gradient {
+            background: linear-gradient(90deg, #ffffff 0%, #007bff 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-weight: 800;
+        }
+
+
+        .btn-glow:hover {
+            box-shadow: 0 0 25px rgba(0, 123, 255, 0.6);
+            transform: translateY(-3px);
+            transition: 0.3s;
+        }
+
+
+        .blink-caret {
+            animation: blink 1s steps(1) infinite;
+        }
+        @keyframes blink { 50% { opacity: 0; } }
+    </style>
+</head>
+<body>
+
+
+    <nav class="sticky-nav">
+        <div class="p-6 flex justify-between items-center max-w-7xl mx-auto">
+            <h1 class="text-xl font-bold tracking-tighter uppercase">Lucio <span class="electric-blue">Albani</span></h1>
+            <div class="space-x-6">
+                <a href="#sobre-mi" class="silver-mist hover:text-white transition">Sobre mí</a>
+                <a href="#casos" class="silver-mist hover:text-white transition">Casos de Éxito</a>
+                <a href="https://w.app/lucioalbanii" class="bg-electric text-white px-4 py-2 rounded-md font-medium btn-glow">Contactame</a>
+            </div>
+        </div>
+    </nav>
+
+
+    <header class="py-24 px-6 max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between">
+        <div class="md:w-2/3 text-center md:text-left">
+            <h2 class="text-5xl md:text-7xl font-black leading-tight mb-6 uppercase">
+                Front-End <br>
+                <span id="typing-text" class="electric-blue"></span><span class="text-white blink-caret">|</span>
+            </h2>
+            <p class="silver-mist text-lg mb-8 max-w-2xl">
+                Transformo ideas en realidades digitales de alto rendimiento. Especialista en optimización de performance y experiencias de usuario.
+            </p>
+        </div>
+        <img src="https://i.postimg.cc/8CH8cBM8/unnamed.jpg" class="w-48 h-48 rounded-full border-4 border-dark hover:scale-105 transition duration-500 shadow-2xl object-cover">
+    </header>
+
+
+    <section id="sobre-mi" class="py-24 px-6 max-w-7xl mx-auto border-t border-dark">
+        <h3 class="text-5xl md:text-6xl mb-16 uppercase tracking-tighter font-black">SOBRE MI</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+            <div>
+                <h4 class="text-2xl uppercase tracking-widest text-gradient mb-3">QUIEN SOY</h4>
+                <p class="silver-mist text-lg leading-relaxed">Hola, soy Lucio Albani y soy programador Front-End | Social Media Manager de YPF Aimogasta.</p>
+            </div>
+            <div>
+                <h4 class="text-2xl uppercase tracking-widest text-gradient mb-3">QUE HAGO</h4>
+                <p class="silver-mist text-lg leading-relaxed">Mi trabajo consiste en diseñar y optimizar páginas web mediante código (HTML, CSS, JS).</p>
+            </div>
+            <div>
+                <h4 class="text-2xl uppercase tracking-widest text-gradient mb-3">MI SERVICIO</h4>
+                <p class="silver-mist text-lg leading-relaxed">Mi servicio es muy personalizado, antes de comenzar con la creación de cada página web se le pregunta al cliente todos los requisitos que tiene que cumplir la página para cumplir sus expectativas.</p>
+            </div>
+            <div>
+                <h4 class="text-2xl uppercase tracking-widest text-gradient mb-3">FORMAS DE PAGO</h4>
+                <p class="silver-mist text-lg leading-relaxed">Las formas de pago son USDT y pesos argentinos. Aunque se puede acordar con el cliente en casos especiales.</p>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="casos" class="py-24 px-6 max-w-7xl mx-auto border-t border-dark">
+        <h3 class="text-6xl md:text-8xl text-center mb-24 text-gradient uppercase tracking-tighter">CASOS DE ÉXITO</h3>
+        <div class="flex flex-col lg:flex-row gap-16 items-center lg:items-start justify-center">
+            <div class="w-full max-w-[400px] order-2 lg:order-1">
+                <h5 class="text-blue-500 font-bold tracking-[0.2em] uppercase text-xs mb-6 text-center lg:text-left">TESTIMONIO</h5>
+                <div style="position:relative; width:100%; height:0px; padding-bottom:177.77%" class="rounded-3xl overflow-hidden border-2 border-dark shadow-2xl">
+                    <iframe allow="fullscreen" allowfullscreen height="100%" src="https://streamable.com/e/erzmvb?" width="100%" style="border:none; width:100%; height:100%; position:absolute; left:0px; top:0px; overflow:hidden;"></iframe>
+                </div>
+            </div>
+            <div class="lg:w-1/2 order-1 lg:order-2 text-center lg:text-left">
+                <h4 class="text-4xl md:text-5xl font-black mb-4 uppercase tracking-tight">SANTINO NICASTRO</h4>
+                <p class="silver-mist text-xl md:text-2xl mb-12 leading-relaxed">Le reordené la estructura de su web y cambié su página anterior hecha por <span class="text-white font-bold">Canva</span> por una mucho más moderna y profesional.</p>
+                <a href="https://lucio365.github.io/p1/" target="_blank" class="inline-block bg-electric text-white px-10 py-5 rounded-xl font-black text-lg btn-glow uppercase tracking-wide">PAGINA WEB DE SANTINO</a>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="py-32 px-6 max-w-7xl mx-auto border-t border-dark text-center">
+        <h4 class="text-4xl md:text-6xl uppercase tracking-tighter text-gradient mb-10">¿Queres saber mas?</h4>
+        <a href="https://w.app/lucioalbanii" target="_blank" class="inline-block bg-white text-black px-12 py-6 rounded-2xl font-black text-2xl hover:bg-electric hover:text-black transition-all duration-300 btn-glow uppercase tracking-tighter">
+            HABLEMOS
+        </a>
+    </section>
+
+
+    <footer class="py-20 border-t border-dark text-center">
+        <p class="silver-mist text-xs tracking-widest uppercase">© 2026 LUCIO ALBANI | PROGRAMADOR FRONT-END</p>
+    </footer>
+
+
+    <script>
+        const typingTextElement = document.getElementById('typing-text');
+        const phrases = ["Rápido.", "Moderno.", "Profesional.", "A Código."];
+        let phraseIndex = 0; let charIndex = 0; let isDeleting = false;
+        function typeWriter() {
+            const currentPhrase = phrases[phraseIndex];
+            if (isDeleting) { typingTextElement.textContent = currentPhrase.substring(0, charIndex - 1); charIndex--; }
+            else { typingTextElement.textContent = currentPhrase.substring(0, charIndex + 1); charIndex++; }
+            let typeSpeed = 100; if (isDeleting) typeSpeed /= 2;
+            if (!isDeleting && charIndex === currentPhrase.length) { typeSpeed = 2000; isDeleting = true; }
+            else if (isDeleting && charIndex === 0) { isDeleting = false; phraseIndex = (phraseIndex + 1) % phrases.length; typeSpeed = 500; }
+            setTimeout(typeWriter, typeSpeed);
+        }
+        document.addEventListener('DOMContentLoaded', typeWriter);
+    </script>
+</body>
+</html>
+>>>>>>> 91c9e79f167ec3e62794642e708181eb46107aec
